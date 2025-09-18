@@ -1,0 +1,197 @@
+
+body{
+    margin:0 40px;
+}
+.A2{
+    display: flex;
+    justify-content: space-between;
+}
+.A2 ul{
+    display: flex;
+    list-style: none;
+}
+#logo{
+    width:150px;
+    height: auto;
+    object-fit: contain;
+}
+a{
+    text-decoration: none;
+}
+.A2 ul li{
+    padding:20px 20px;
+    font-size: 18px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.A2 .A3{
+    flex:1;
+}
+.A3 li :hover{
+    padding-bottom: 5px;
+    border-bottom: 2px solid black;
+}
+
+.B{
+    margin-top:40px;
+    background-image: url("image5.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center -320px;
+}
+.B1{
+    width: 100%;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    padding-bottom: 25px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.B button{
+    background-color: black;
+    color: white;
+    padding: 8px 10px;
+    cursor: pointer;
+    border-radius: 4px;
+    border:1px solid black
+}
+
+.D{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    margin-top: 40px;
+    gap:20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.D img {
+    width: 100%;
+    max-width: 350px; 
+    height: auto;
+}
+
+a{
+    color: rgb(3,3,90);
+}
+
+.E{
+    margin-top:100px ;
+    background-image: url("image10.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height:500px;
+    color: white;
+}
+.E1
+{
+    padding-top: 120px;
+    padding-left: 100px;
+}
+.E1 h2{
+    font-size: 35px;
+}
+.E1 p{
+    font-size: 18px;
+    line-height: 1.5;
+}
+.E1 button{
+    background-color: rgb(64, 64, 184);
+    color: white;
+    border: 1px solid rgb(66,64,184);
+    padding: 10px 10px;
+    font-weight: bold;
+    font-size: 14px;
+    padding-top: 10px;
+    border-radius: 4px;
+}
+
+.f1 button{
+    max-width: 100px;
+    margin-left: 22px;
+    padding: 8px 8px;
+    background-color: rgb(64, 64, 184);
+    color: white;
+    border: 1px solid rgb(66,64,184);
+    font-weight: bold;
+    font-size: 14px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    cursor: pointer;
+} 
+.F{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    margin-top: 40px;
+    gap:20px;
+    
+    
+    
+}
+
+.F img{
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+}
+.f1{
+    background-color: white;
+    border:1px solid #ddd;
+    box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    padding:0 20px;
+    padding-top:20px;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    
+    
+}
+.menu{
+    cursor: pointer;
+    position: absolute;
+    top:20px;
+    right:55px;
+    z-index: 2;
+    display: none;
+}
+@media(max-width:700px){
+    .menu{
+        display: block;
+
+    }
+    .A .A3{
+        display: block;
+        position: absolute;
+        left:0;
+        top:0;
+        background-color: #fff;
+        width:50%;
+        height:100%;
+        transform: translateX(-500px);
+        border-right: #ccc 1px solid;
+        opacity: 0.9;
+    }
+    .A .A3 li{
+        border-bottom: #605d5d 1px solid;
+
+    }
+    .A .A3 li:last-child{
+        border-bottom: 0;
+    }
+    .A .A3.show{
+        transform: translateX(-20px);
+    }
+    .D{
+       grid-template-columns: repeat(2,1fr); 
+    }
+    .E p{
+        display: none;
+    }
+    .F{
+        grid-template-columns: repeat(2,1fr);
+    }
+    .B1{
+        border:1px solid #ddd;
+        border-radius: 8px;
+    }
+}
